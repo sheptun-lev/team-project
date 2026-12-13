@@ -1,5 +1,7 @@
 // Лабораторная работа № 8. Командная часть
 #include <iostream>
+#include <cmath>
+#include "vinnikov.h"
 using namespace std;
 
 // ===== Главная функция: меню =====
@@ -7,10 +9,34 @@ int main() {
     int choice;
     do {
         cout << "\n=== Программа расчётов. ===\n";
+        cout << "5. Площадь прямоугольника\n";
+        cout << "6. Периметр прямоугольника\n";
+        cout << "7. Диагональ прямоугольника\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
         switch (choice) {
+            case 5: {
+                double a, b;
+                cout << "Введите стороны a и b: ";
+                cin >> a >> b;
+                cout << "Площадь = " << rectangleArea(a, b) << "\n";
+                break;
+            }
+            case 6: {
+                double a, b;
+                cout << "Введите стороны a и b: ";
+                cin >> a >> b;
+                cout << "Периметр = " << rectanglePerimeter(a, b) << "\n";
+                break;
+            }
+            case 7: {
+                double a, b;
+                cout << "Введите стороны a и b: ";
+                cin >> a >> b;
+                cout << "Диагональ = " << rectangleDiagonal(a, b) << "\n";
+                break;
+            }
             case 0:
                 cout << "Работа завершена.\n";
                 break;
