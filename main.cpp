@@ -1,6 +1,6 @@
 // Лабораторная работа № 8. Командная часть
 #include <iostream>
-#include "Nikitin.h"
+#include "nikitin.h"
 
 using namespace std;
 

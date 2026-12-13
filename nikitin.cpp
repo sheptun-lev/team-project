@@ -1,4 +1,4 @@
-#include "Nikitin.h"
+#include "nikitin.h"
 
 // Объявление ПИ
 const double PI = 3.14159265358979323846;
